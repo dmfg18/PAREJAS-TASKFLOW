@@ -10,11 +10,30 @@
     height: 100vh;
 }
 
+.navbar {
+    width: 220px;
+    background-color: #1a194d; 
+    color: white;
+    padding: 20px;
+}
+
+.navbar h2 {
+    margin-bottom: 30px;
+}
+
+.navbar ul {
+    list-style: none; 
+}
+
+.navbar li {
+    padding: 10px 0;
+    cursor: pointer;
+}
 
 
 .zona-central {
-    flex: 1; 
-    background-color: #f0f0f0;
+    flex: 1;
+    background-color: #f0f0f0; 
     padding: 20px;
 }
 
@@ -36,9 +55,20 @@
 }
 
 .columna {
-    flex: 1; 
     background-color: #e5e7eb;
-    height: 300px;
+    height: 300px; 
     padding: 10px;
 }
 
+.panel-derecho {
+    width: 250px;
+    background-color: white;
+    padding: 20px;
+}
+
+.widget {
+    background-color: #f0f0f0;
+    padding: 15px;
+    margin-bottom: 20px;
+    height: 150px;
+}
