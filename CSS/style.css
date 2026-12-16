@@ -5,27 +5,24 @@
     font-family: sans-serif;
 }
 
-.app-contenedor {
-    display: flex;
-    height: 100vh;
+img {
+    max-width: 100%;
 }
 
-/* ===== NAVBAR ===== */
-.logo {
-    width: 35%;
+.app-contenedor {
+    display: flex;
+    min-height: 100vh;
+    min-width: 0;
 }
 
 .navbar {
     position: relative;
-    width: 220px;
+    width: clamp(150px, 20vw, 220px);
+    min-height: 600px;
+    flex-shrink: 0;
     background-color: #1a194d;
     color: white;
     padding: 20px;
-}
-
-.navbar h2 {
-    margin: 0;
-    margin-bottom: 30px;
 }
 
 .navbar ul {
@@ -50,8 +47,11 @@
 }
 
 .marca h2 {
-    margin-left: 10px;
-    margin-top: 25px;
+    margin: 25px 0 30px 10px;
+}
+
+.logo {
+    width: 35%;
 }
 
 .button {
@@ -66,27 +66,26 @@
     text-align: center;
 }
 
+.cohete img {
+    width: min(240px, 100%);
+    height: auto;
+}
+
 .eslogan {
     position: absolute;
     bottom: 20px;
     left: 20px;
+    right: 20px;
     text-align: center;
 }
 
-.cohete img {
-    display: inline-block;
-    width: 240px;
-    max-width: 100%;
-    height: auto;
-}
-
-/* ===== ZONA CENTRAL ===== */
 .zona-central {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 250px;
+    grid-template-columns: minmax(0, 1fr) clamp(160px, 22vw, 250px);
     grid-template-rows: auto auto auto 1fr;
     gap: 20px;
     flex: 1;
+    min-width: 0;
     background-color: #f0f0f0;
     padding: 20px;
 }
@@ -94,20 +93,23 @@
 .header {
     grid-column: 1 / -1;
     display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
     justify-content: space-between;
     align-items: center;
     background-color: white;
     padding: 15px;
+    min-width: 0;
 }
 
 .buscar-contenedor {
     position: relative;
-    width: 25%;
+    flex: 1 1 140px;
+    max-width: 260px;
+    min-width: 0;
 }
 
 .fa-search {
-    display: flex;
-    align-items: center;
     position: absolute;
     left: 12px;
     top: 12px;
@@ -123,7 +125,8 @@
 .iconos {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: clamp(6px, 1vw, 15px);
+    flex-shrink: 0;
 }
 
 .campana {
@@ -135,38 +138,40 @@
     padding: 10px;
     border-radius: 50%;
     background-color: #d1d5db;
-    font-size: 30px;
+    font-size: clamp(20px, 2.2vw, 30px);
 }
 
 .banner {
-    background-color: #d1d5db;
+    background: linear-gradient(to right, #bdb2cf, #bda0d6);
     padding: 20px;
+    border-radius: 10px;
+    min-width: 0;
 }
 
 .banner h3 {
-    font-size: 28px;
-    margin-left: 50px;
+    font-size: clamp(16px, 2.4vw, 28px);
+    margin-left: clamp(0px, 4vw, 50px);
 }
 
-/* ===== AÑADIR TAREA ===== */
 .anadir-tarea {
     padding: 10px;
     border-radius: 5px;
     background-color: white;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+    min-width: 0;
 }
 
 .fa-circle-plus {
     margin-right: 8px;
     color: #4520df;
-    font-size: 44px;
+    font-size: clamp(26px, 3.5vw, 44px);
     vertical-align: middle;
 }
 
 .anadir-tarea h1 {
     display: inline-block;
     vertical-align: middle;
-    font-size: 36px;
+    font-size: clamp(20px, 3vw, 36px);
 }
 
 .bloques-tarea {
@@ -178,13 +183,12 @@
 }
 
 .escribe-tarea {
-    flex: 1;
-    min-width: 200px;
+    flex: 1 1 160px;
+    min-width: 0;
     height: 38px;
     padding: 8px;
     border: 1px solid #ccc;
     border-radius: 6px;
-    background-color: white;
 }
 
 .fecha,
@@ -203,11 +207,11 @@
 }
 
 .fecha {
-    width: 13%;
+    flex: 0 0 120px;
 }
 
 .categoria {
-    width: 15%;
+    flex: 0 0 140px;
 }
 
 .icono-izq,
@@ -236,7 +240,6 @@
     cursor: pointer;
     appearance: none;
     -webkit-appearance: none;
-    -moz-appearance: none;
     z-index: 2;
 }
 
@@ -250,26 +253,117 @@
     cursor: pointer;
     font-size: 15px;
     white-space: nowrap;
-    width: 12%;
+    flex: 0 0 auto;
 }
 
-/* ===== TABLERO ===== */
 .tablero {
     display: flex;
+    flex-wrap: wrap;
     gap: 15px;
+    min-width: 0;
 }
 
 .columna {
-    background-color: #e5e7eb;
-    height: 300px;
+    flex: 1 1 160px;
+    min-width: 0;
+    min-height: 300px;
     padding: 10px;
+    border-radius: 10px;
 }
 
-/* ===== PANEL DERECHO ===== */
+.azul {
+    background-color: #dbeafe;
+}
+
+.verde {
+    background-color: #c8e6c9;
+}
+
+.verde-claro {
+    background-color: #e8f5e9;
+}
+
+.columna h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+}
+
+.contador {
+    background-color: white;
+    color: #333;
+    font-size: 13px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.tarjeta p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.tarjeta-abajo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 8px;
+    font-size: 12px;
+    color: gray;
+}
+
+.tarjeta-abajo span i {
+    margin-right: 4px;
+}
+
+.etiqueta {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.etiqueta-diseno {
+    color: #2563eb;
+}
+
+.etiqueta-frontend {
+    color: #7c3aed;
+}
+
+.etiqueta-docs {
+    color: #16a34a;
+}
+
+.etiqueta-backend {
+    color: #ea580c;
+}
+
+.etiqueta-bug {
+    color: #dc2626;
+}
+
+.tachado {
+    text-decoration: line-through;
+    color: gray;
+}
+
 .panel-derecho {
     grid-column: 2;
     grid-row: 2 / 5;
-    width: 250px;
+    width: 100%;
+    min-width: 0;
     background-color: white;
     padding: 20px;
     align-self: start;
@@ -279,16 +373,20 @@
     background-color: #f0f0f0;
     padding: 15px;
     margin-bottom: 20px;
-    height: 160px;
+    min-height: 160px;
 }
 
 .widget:first-child {
-    height: 190px;
+    min-height: 190px;
 }
 
 .progreso-contenido {
     text-align: center;
     margin-top: 12px;
+}
+
+.progreso-contenido p {
+    font-size: 14px;
 }
 
 .grafico-progreso {
@@ -305,10 +403,6 @@
     font-weight: bold;
 }
 
-.progreso-contenido p {
-    font-size: 14px;
-}
-
 .diseño,
 .backend,
 .frontend,
@@ -317,8 +411,8 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 5px;
-    margin-top: 5px;
+    gap: 5px;
+    margin: 5px 0;
 }
 
 .widget-eslogan {
