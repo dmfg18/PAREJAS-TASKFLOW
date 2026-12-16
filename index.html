@@ -4,32 +4,51 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TaskFlow</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="https://kit.fontawesome.com/a07349ca3f.js" crossorigin="anonymous"></script>
 </head>
 <body>
-
+ 
     <div class="app-contenedor">
-
+ 
         <nav class="navbar">
-            <h2>TaskFlow</h2>
+            <div class="marca">
+                <img src="https://static.vecteezy.com/system/resources/previews/071/168/844/non_2x/3d-illustration-of-a-character-under-a-large-blue-checkmark-png.png%22 alt="Logo de TaskFlow" class="logo">
+                <h2>TaskFlow</h2>
+            </div>
             <ul>
-                <li>Inicio</li>
-                <li>Estadísticas</li>
-                <li>Configuración</li>
-                <li>Acerca de</li>
+                <div class="button">
+                    <li class="activo"><i class="fa-solid fa-house"></i>      Inicio</li>
+                    <li><i class="fa-solid fa-chart-simple"></i>    Estadísticas</li>
+                    <li><i class="fa-solid fa-cog"></i>    Configuración</li>
+                    <li><i class="fa-solid fa-info-circle"></i>    Acerca de</li>
+                </div>
             </ul>
+            <ul>
+                <div class="cohete">
+                    <img src="https://static.vecteezy.com/system/resources/previews/068/621/957/non_2x/joyful-rocket-character-3d-animation-launch-success-fun-isolated-on-transparent-background-free-png.png%22 alt="Cohete" class="cohete">
+                </div>
+            </ul>
+            <p class="eslogan">¡Organiza, avanza y alcanza tus objetivos!</p>
         </nav>
-
+ 
         <main class="zona-central">
             
             <header class="header">
-                <div class="buscador">Buscar tareas...</div>
+                    <div class="buscar-contenedor">
+                        <i class="fa-solid fa-search"></i>
+                        <input type="text" placeholder="Buscar tareas..." class="buscar-tarea">
+                    </div>
+                    <div class="iconos">
+                        <div class="campana"><i class="fa-solid fa-bell"></i></div>
+                        <div class="usuario"><i class="fa-solid fa-circle-user"></i></div>
+                    </div>
             </header>
-
+ 
             <div class="banner">
-                <h1>¡Hola, equipo!</h1>
+                <h1>Hola equipo</h1>
             </div>
-
+ 
             <div class="tablero">
                 <div class="columna">
                     <h3>Por hacer</h3>
@@ -41,19 +60,36 @@
                     <h3>Completadas</h3>
                 </div>
             </div>
-
+ 
+            <aside class="panel-derecho">
+                <div class="widget">
+                    <h3><i class="fa-solid fa-chart-simple"></i> Tu progreso</h3>
+                    <div class="progreso-contenido">
+                        <div class="grafico-progreso" role="img" aria-label="Progreso completado: 33 por ciento">
+                            <span>33%</span>
+                        </div>
+                        <p>1 de 3 tareas completadas</p>
+                    </div>
+                </div>
+                <div class="widget">
+                    <h3> Categorías</h3>
+                    <p class="diseño"><span><i class="fa-solid fa-circle" style="color: blue"></i> Diseño</span><span>1</span></p>
+                    <p class="backend"><span><i class="fa-solid fa-circle" style="color: orange"></i> Backend</span><span>1</span></p>
+                    <p class="frontend"><span><i class="fa-solid fa-circle" style="color: purple"></i> Frontend</span><span>1</span></p>
+                    <p class="docs"><span><i class="fa-solid fa-circle" style="color: green"></i> Docs</span><span>1</span></p>
+                    <p class="bug"><span><i class="fa-solid fa-circle" style="color: red"></i> Bug</span><span>1</span></p>
+ 
+                </div>
+                <div class="widget-eslogan">
+                    <h3>🏆</h3>
+                    <h3>¡Tú puedes!</h3>
+                    <p>Pequeños pasos, grandes logros.</p>
+                    </div>
+            </aside>
+ 
         </main>
-
-        <aside class="panel-derecho">
-            <div class="widget">
-                <h3>Tu progreso</h3>
-            </div>
-            <div class="widget">
-                <h3>Categorías</h3>
-            </div>
-        </aside>
-
+ 
     </div>
-
+ 
 </body>
 </html>
