@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TaskFlow</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/a07349ca3f.js" crossorigin="anonymous"></script>
 </head>
 <body>
-
+ 
     <div class="app-contenedor">
+ 
         <nav class="navbar">
             <h2>TaskFlow</h2>
             <ul>
@@ -18,16 +20,49 @@
                 <li>Acerca de</li>
             </ul>
         </nav>
+ 
         <main class="zona-central">
-            
+           
             <header class="header">
                 <div class="buscador">Buscar tareas...</div>
             </header>
-
+ 
             <div class="banner">
-                <h1>¡Hola, equipo!</h1>
+                <h1>👋🏻¡Hola, equipo!</h1>
+                <h3>Gestiona tus tareas de forma fácil y visual</h3>
             </div>
-
+ 
+            <div class="anadir-tarea">
+                <i class="fa-solid fa-circle-plus" style="cursor: pointer;"></i><h1>Añadir nueva tarea</h1>
+                <div class="bloques-tarea">
+                    <input type="text" placeholder="Escribe una nueva tarea..." class="escribe-tarea">
+ 
+                    <div class="fecha">
+                        <i class="icono-izq fa-regular fa-calendar-days"></i>
+                        <select aria-label="Elegir fecha">
+                            <option value="">Sin fecha</option>
+                            <option value="hoy">Hoy</option>
+                            <option value="manana">Mañana</option>
+                            <option value="semana">Esta semana</option>
+                        </select>
+                        <i class="icono-der fa-solid fa-angle-down"></i>
+                    </div>
+ 
+                    <div class="categoria">
+                        <i class="icono-izq fa-solid fa-tags"></i>
+                        <select aria-label="Elegir categoría">
+                            <option value="">Sin categoría</option>
+                            <option value="trabajo">Trabajo</option>
+                            <option value="personal">Personal</option>
+                            <option value="estudio">Estudio</option>
+                        </select>
+                        <i class="icono-der fa-solid fa-angle-down"></i>
+                    </div>
+ 
+                    <button class="boton-anadir">+ Añadir</button>
+                </div>
+            </div>
+ 
             <div class="tablero">
                 <div class="columna">
                     <h3>Por hacer</h3>
@@ -39,12 +74,18 @@
                     <h3>Completadas</h3>
                 </div>
             </div>
-
+ 
         </main>
-
-        
-
+ 
+        <aside class="panel-derecho">
+            <div class="widget">
+                <h3>Tu progreso</h3>
+            </div>
+            <div class="widget">
+                <h3>Categorías</h3>
+            </div>
+        </aside>
+ 
     </div>
-
 </body>
 </html>
